@@ -265,7 +265,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@yourusername](https://github.com/23bq1a4756-ctrl)
 - Email: your.email@example.com
 
 ---
@@ -284,7 +284,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If you have any questions or need help, please:
 - Open an issue on GitHub
 - Check the [documentation](DEPLOYMENT_GUIDE.md)
-- Email: support@example.com
+- Email: 23bq1a4756@gmail.com
 
 ---
 
@@ -301,4 +301,4 @@ If you have any questions or need help, please:
 
 ---
 
-**Made with ❤️ by [Your Name]**
+**Made By Madhu sri**
